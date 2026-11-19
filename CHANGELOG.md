@@ -8,6 +8,13 @@ Las entradas están escritas para el cliente: en lenguaje natural y sin detalles
 
 ---
 
+## [v1.03.03] - 2026-11-19
+
+### Mantenimiento
+
+- Se cierra por configuración un fallo de seguridad reciente de PHP (CVE-2026-115560) desactivando una función que el juego no usa.
+- Componentes del servidor y de la web actualizados a sus últimas versiones compatibles. Sin avisos de seguridad pendientes. El juego no cambia.
+
 ## [v1.03.02] - 2026-10-30
 
 ### Mantenimiento
