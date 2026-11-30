@@ -1,0 +1,13 @@
+/* Crédito de Thrax: el mismo bloque en el panel, en Modo Fiesta y en la pantalla TV. */
+.thrax-credit{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5em .75em;min-height:44px;color:inherit;text-decoration:none;font-size:.8125rem}
+.thrax-credit svg{height:20px;width:auto;flex:none}
+.thrax-credit .tx1{fill:var(--thrax-mark,#a62b36)}
+.thrax-credit .tx2{fill:var(--thrax-mark,#7d1f28)}
+.thrax-credit .tx3{fill:var(--thrax-mark,#d23b46)}
+@supports (color:color-mix(in oklab,red,blue)){
+.thrax-credit .tx1{fill:var(--thrax-mark,color-mix(in oklab,#a62b36,currentColor 22%))}
+.thrax-credit .tx2{fill:var(--thrax-mark,color-mix(in oklab,#7d1f28,currentColor 22%))}
+.thrax-credit .tx3{fill:var(--thrax-mark,color-mix(in oklab,#d23b46,currentColor 22%))}
+}
+.thrax-credit:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.thrax-credit--compact { min-height: 0; }

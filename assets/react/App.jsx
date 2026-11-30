@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import confetti from 'canvas-confetti';
 import QRCodeStyling from 'qr-code-styling';
 import logoB from '@assets/logo-b.png';
+import { ThraxCredit } from './ThraxCredit.jsx';
 
 const playSoundEffect = (type) => {
     const AudioContext = window.AudioContext || window.webkitAudioContext;
@@ -155,10 +156,6 @@ const StatusBadge = ({ status }) => {
     const labels = { PLAYING: "EN JUEGO", PAUSED: "PAUSA", CHECKING: "COMPROBANDO", STOPPED: "ESPERANDO" };
     return <div className={`px-2 py-1 md:px-3 md:py-1 rounded-full text-[9px] md:text-[10px] font-bold tracking-widest border backdrop-blur-md ${styles[status]}`}><span className="w-1.5 h-1.5 rounded-full bg-current inline-block mr-1 md:mr-2 animate-pulse"></span>{labels[status]}</div>;
 };
-
-const ThraxLogo = () => (
-    <img src="/assets/Thrax.es.svg" alt="Thrax.es" className="h-4 md:h-5 w-auto" />
-);
 
 // --- BINGO LOGO COMPONENT (CLEAN VERSION) ---
 const BingoLogo = ({ className }) => (
@@ -413,9 +410,8 @@ const LandingPage = ({ onSelectMode }) => {
                     <BingoLogo className="w-24 h-24 md:w-32 md:h-32" />
                 </div>
                 <h1 className="text-3xl md:text-5xl font-black tracking-tight mb-2">BINGOENCASA<span className="opacity-50 font-normal">.ES</span></h1>
-                <div className="flex items-center justify-center gap-2 opacity-80">
-                    <span className="text-[10px] uppercase tracking-widest text-white/55">Powered by</span>
-                    <img src="/assets/Thrax.es.svg" alt="Thrax.es" className="h-6 md:h-8 w-auto" />
+                <div className="text-white/70">
+                    <ThraxCredit />
                 </div>
             </div>
 
@@ -1573,9 +1569,8 @@ const App = () => {
                             </div>
                         </div>
                     )}
-                    <div className="hidden lg:flex items-center gap-2 opacity-80">
-                        <span className="text-[9px] uppercase tracking-widest text-white/55">Creado por</span>
-                        <img src="/assets/Thrax.es.svg" alt="Thrax.es" className="h-4 w-auto" />
+                    <div className="hidden lg:block text-white/70">
+                        <ThraxCredit compact />
                     </div>
                 </div>
                 <div className="flex items-center gap-1 md:gap-3">

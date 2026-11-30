@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./thrax-credit.css";
 @source "../**/*.{js,jsx}";
 @source "../../templates/**/*.twig";
 

@@ -8,6 +8,12 @@ Las entradas están escritas para el cliente: en lenguaje natural y sin detalles
 
 ---
 
+## [v1.03.04] - 2026-11-30
+
+### Cambiado
+
+- Crédito de Thrax ("Desarrollado por" con el logo) unificado en la pantalla de inicio, en la cabecera de la partida, en el panel de administración y en la pantalla para unirse al Modo Fiesta. Sustituye a los rótulos "Powered by" y "Creado por". El cartón impreso no cambia.
+
 ## [v1.03.03] - 2026-11-19
 
 ### Mantenimiento

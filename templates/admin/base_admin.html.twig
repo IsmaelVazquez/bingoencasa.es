@@ -11,6 +11,9 @@
     </head>
     <body class="bg-slate-50 text-slate-900">
         {% block body %}{% endblock %}
+        {% block credito %}
+            <div class="flex justify-center px-4 py-6 text-slate-600">{{ include('_credito_thrax.html.twig') }}</div>
+        {% endblock %}
         {% block javascripts %}
             {{ vite_entry_script_tags('admin') }}
         {% endblock %}
