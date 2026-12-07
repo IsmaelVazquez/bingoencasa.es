@@ -8,6 +8,12 @@ Las entradas están escritas para el cliente: en lenguaje natural y sin detalles
 
 ---
 
+## [v1.03.05] - 2026-12-07
+
+### Mantenimiento
+
+- Actualización de seguridad de dependencias del servidor y de la web. El juego no cambia.
+
 ## [v1.03.04] - 2026-11-30
 
 ### Cambiado
